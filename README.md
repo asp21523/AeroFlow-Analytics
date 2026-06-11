@@ -149,13 +149,8 @@ The goal is to demonstrate the application of mechanical and aerospace engineeri
 
 ---
 
-## Screenshots
+![Dynamic Analysis](images/Dynamic.png)
 
-### Dashboard Overview
-![Dashboard](images/dashboard.png)
+![Static Analysis](images/Static.png)
 
-### Flow Analysis
-![Flow Analysis](images/flow_analysis.png)
-
-### Design Comparison
-![Comparison](images/comparison.png)
+![Total Analysis](images/Total.png)
